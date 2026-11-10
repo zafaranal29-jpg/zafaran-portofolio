@@ -599,7 +599,7 @@ const routeGraph = (cfg: SeoConfig, route: RouteSeo): Record<string, unknown>[] 
   const extras: Record<string, unknown>[] = [];
 
   if (route.path === '/') {
-    extras.push(faqPage(HOME_FAQ));
+    if (HOME_FAQ.length) extras.push(faqPage(HOME_FAQ));
     extras.push({
       '@type': 'HowTo',
       '@id': `${canonical}#howto-hire`,
@@ -762,7 +762,7 @@ const routeGraph = (cfg: SeoConfig, route: RouteSeo): Record<string, unknown>[] 
   }
 
   if (route.path === '/contact') {
-    extras.push(faqPage(CONTACT_FAQ));
+    if (CONTACT_FAQ.length) extras.push(faqPage(CONTACT_FAQ));
     extras.push({
       '@type': 'ContactPage',
       '@id': `${canonical}#contactpage`,
@@ -891,8 +891,6 @@ const noscriptHtml = (cfg: SeoConfig): string => `  <noscript>
     <div style="max-width:46rem;margin:5rem auto;padding:0 1.25rem;font-family:system-ui,-apple-system,sans-serif;line-height:1.6">
       <h1 style="font-size:clamp(1.6rem,4vw,2.4rem);margin:0 0 1rem">${escapeAttr(cfg.owner)} — ${escapeAttr(cfg.jobTitle)}</h1>
       <p>${escapeAttr(cfg.headline)}</p>
-      <p>${escapeAttr(HOME_FAQ[0].a)}</p>
-      <p>${escapeAttr(CONTACT_FAQ[0].a)}</p>
       <ul>
         <li><a href="/projects">Projects — ${S.projects.length} shipped</a></li>
         <li><a href="/career">Career — ${S.career.length} roles</a></li>

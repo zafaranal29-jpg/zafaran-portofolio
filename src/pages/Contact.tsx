@@ -8,7 +8,6 @@ import { useLanguage } from '../lib/catalog';
 import { ext } from '../lib/utils';
 import { Icon, type IconName } from '../lib/utils.tsx';
 import { PageHeader } from '../components/FilterGallery';
-import { FaqList } from '../components/FaqList';
 import { ProcessSteps } from '../components/ProcessSteps';
 import { useUI } from '../lib/ui';
 
@@ -529,8 +528,6 @@ export default function Contact() {
         <InteractiveTitle text={t('How it works.', 'Cara kerjanya.', '标准合作交付流程。')} className="sub-h" />
         <ProcessSteps />
 
-        <InteractiveTitle text={t('Common questions.', 'Pertanyaan umum.', '常见疑问与咨询。')} className="sub-h" />
-        <FaqList />
         {/* Direct answers, phrased for answer engines: short, self-contained,
             and mirrored in the page's FAQPage structured data. */}
         <div className="answers rv" aria-labelledby="answers-h">

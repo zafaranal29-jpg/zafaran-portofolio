@@ -544,7 +544,7 @@ const careerRaw: CareerItem[] = [
   {
     period: { en: '1 term', id: '1 periode', zh: '1 periode' },
     start: '2024-10',
-    end: null,
+    end: '2025-10',
     role: { en: 'Secretary, HR Development Department', id: 'Sekretaris Departemen PSDM', zh: 'Sekretaris Departemen PSDM' },
     org: 'Badan Eksekutif Mahasiswa',
     location: { en: 'Bekasi, Indonesia', id: 'Bekasi, Indonesia', zh: 'Bekasi, Indonesia' },
@@ -701,6 +701,7 @@ export const S: SiteConfig = {
     'Git',
     'VS Code',
     'Android Studio',
+    'Python',
   ],
 
   services: [],
@@ -751,48 +752,7 @@ export const S: SiteConfig = {
    * a Google reviewer) cannot see — an FAQPage rich result requires exactly
    * that. Add a question here and it appears in the UI *and* the schema.
    */
-  faq: [
-    {
-      q: { en: 'Who is Zafaran?', id: 'Siapa Zafaran?', zh: 'Siapa Zafaran?' },
-      a: {
-        en: 'Zafaran is an Informatics Engineering student at Universitas Esa Unggul and a web developer focused on UI/UX design, frontend, and backend development.',
-        id: 'Zafaran adalah mahasiswa Teknik Informatika di Universitas Esa Unggul sekaligus web developer yang fokus pada UI/UX design, frontend, dan backend development.',
-        zh: 'Zafaran adalah mahasiswa Teknik Informatika di Universitas Esa Unggul sekaligus web developer yang fokus pada UI/UX design, frontend, dan backend development.',
-      },
-    },
-    {
-      q: { en: 'What can you build?', id: 'Apa saja yang bisa dikerjakan?', zh: 'Apa saja yang bisa dikerjakan?' },
-      a: {
-        en: 'Web apps, landing pages, UI/UX design, frontend & backend development, and web-based systems like a POS or a data management tool.',
-        id: 'Aplikasi web, landing page, desain antarmuka (UI/UX), pengembangan frontend & backend, serta sistem berbasis web seperti kasir atau manajemen data.',
-        zh: 'Aplikasi web, landing page, desain antarmuka (UI/UX), pengembangan frontend & backend, serta sistem berbasis web seperti kasir atau manajemen data.',
-      },
-    },
-    {
-      q: { en: 'What technology do you use?', id: 'Teknologi apa yang digunakan?', zh: 'Teknologi apa yang digunakan?' },
-      a: {
-        en: 'Mainly PHP with Laravel, MySQL / PostgreSQL, HTML, CSS (Tailwind), and JavaScript — chosen per project, not forced.',
-        id: 'Terutama PHP dengan Laravel, MySQL / PostgreSQL, HTML, CSS (Tailwind), dan JavaScript — dipilih sesuai kebutuhan tiap proyek.',
-        zh: 'Terutama PHP dengan Laravel, MySQL / PostgreSQL, HTML, CSS (Tailwind), dan JavaScript — dipilih sesuai kebutuhan tiap proyek.',
-      },
-    },
-    {
-      q: { en: 'How do we start a project?', id: 'Bagaimana cara memulai kerja sama?', zh: 'Bagaimana cara memulai kerja sama?' },
-      a: {
-        en: 'Send a brief via WhatsApp or email, then we discuss the scope and details together.',
-        id: 'Kirim pesan lewat WhatsApp atau email berisi ringkasan kebutuhan, lalu kita diskusikan ruang lingkup dan detailnya.',
-        zh: 'Kirim pesan lewat WhatsApp atau email berisi ringkasan kebutuhan, lalu kita diskusikan ruang lingkup dan detailnya.',
-      },
-    },
-    {
-      q: { en: 'How long does it take?', id: 'Berapa lama pengerjaannya?', zh: 'Berapa lama pengerjaannya?' },
-      a: {
-        en: 'It depends on the scope. The timeline is agreed up front before work starts.',
-        id: 'Tergantung ruang lingkup proyek. Detail timeline disepakati di awal sebelum pengerjaan dimulai.',
-        zh: 'Tergantung ruang lingkup proyek. Detail timeline disepakati di awal sebelum pengerjaan dimulai.',
-      },
-    },
-  ],
+  faq: [],
 
   /**
    * Real client quotes from iarty.biz.id, ordered so the homepage shows the

@@ -6,7 +6,6 @@ import { CountUp, InteractiveTitle, useReveal } from '../../hooks/useReveal';
 import { ProjectCard } from '../Cards';
 import { useLanguage } from '../../lib/catalog';
 import { SkillLogo } from '../SkillLogo';
-import { FaqList } from '../FaqList';
 import { ProcessSteps } from '../ProcessSteps';
 
 /* ---------- Marquee: speed follows scroll ---------- */
@@ -273,15 +272,6 @@ export function HomeSections() {
         title={t('From first message to live.', 'Dari chat pertama sampai online.', '从第一条消息到上线。')}
       >
         <ProcessSteps />
-        <div className="home-faq">
-          <h3 className="rv">{t('Common questions.', 'Pertanyaan umum.', '常见问题。')}</h3>
-          <FaqList limit={4} compact />
-          <p className="rv">
-            <Link className="btn2" to="/contact">
-              {t('All questions & the contact form', 'Semua pertanyaan & form kontak', '全部问题与联系表单')} →
-            </Link>
-          </p>
-        </div>
       </Section>
 
       <section className="cta-s" id="contact">
