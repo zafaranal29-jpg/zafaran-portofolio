@@ -830,24 +830,22 @@ body{background:var(--next-bg);color:var(--text);font-family:system-ui,-apple-sy
 
 /* ---------- Potret di tengah ---------- */
 .dot-portrait{
-  position:relative;z-index:1;align-self:end;
-  /* The aspect ratio must match the point grid (114.8 x 120 -> 0.956) or the
-     head gets horizontally stretched. It used to be 1.1/1. */
-  height:min(88svh,58vw);aspect-ratio:0.956/1;
+  position:relative;z-index:1;align-self:center;
+  /* The aspect ratio must match the point grid (115 x 146.35 -> 0.786) or the
+     head gets distorted. It was 0.956/1 for the old square 115x121 grid. */
+  height:min(84svh,54vw);aspect-ratio:0.786/1;
   margin-inline:calc(-1 * clamp(0px,7vw,130px));   /* sedikit masuk ke area teks supaya terasa menyatu */
-  margin-bottom:-3svh;
+  margin-bottom:0;
   touch-action:pan-y;cursor:crosshair;
   /* Dot geometry, read by DotPortrait.tsx. Shared by BOTH themes: light mode
      is the same portrait with the ink inverted, so it uses these same values
      (base .lt-port below still differs; that small lockup needs smaller dots). */
   --dot-scale:1;
   --dot-fill:.45;
-  /* Blend the bottom edge into the next section. This replaces the old
-     two-layer mask, whose ellipse cut 43% of the dots — a bite out of the
-     forehead and a missing shoulder line, which is what made the portrait
-     look broken. A single vertical fade never crosses the silhouette. */
-  -webkit-mask-image:linear-gradient(to bottom,#000 62%,rgba(0,0,0,.85) 78%,transparent 100%);
-  mask-image:linear-gradient(to bottom,#000 62%,rgba(0,0,0,.85) 78%,transparent 100%);
+  /* The hero blends into the next section via .hero::after (a bottom gradient
+     painted OVER everything), so the portrait itself needs no extra mask. */
+  -webkit-mask-image:none;
+  mask-image:none;
 }
 /* Light mode renders the portrait EXACTLY like dark mode: one ink, same dot
    geometry. The only difference is that the ink is inverted (black dots on
@@ -890,7 +888,7 @@ html[data-theme="light"]{--dot-invert:1}
 /* ================= MOBILE ================= */
 @media (max-width:900px){
   .hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;gap:0;align-items:start;padding-top:2.5rem}
-  .dot-portrait{grid-row:1;justify-self:center;width:min(118vw,640px);height:auto;aspect-ratio:.956/1;margin:0 0 -8vw;max-width:none}
+  .dot-portrait{grid-row:1;justify-self:center;width:min(118vw,600px);height:auto;aspect-ratio:.786/1;margin:0 0 -8vw;max-width:none}
   .side{padding-bottom:0}
   .side.left{grid-row:2;align-items:center;text-align:center;margin-top:-2rem}
   .side.right{grid-row:3;align-items:center;text-align:center;margin-top:1.25rem;padding-bottom:7rem}
