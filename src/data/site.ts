@@ -566,7 +566,7 @@ const careerRaw: CareerItem[] = [
     end: null,
     role: { en: 'Informatics Engineering Student', id: 'Mahasiswa Teknik Informatika', zh: 'Mahasiswa Teknik Informatika' },
     org: 'Universitas Esa Unggul',
-    location: { en: 'Jakarta, Indonesia', id: 'Jakarta, Indonesia', zh: 'Jakarta, Indonesia' },
+    location: { en: 'Bekasi, Indonesia', id: 'Bekasi, Indonesia', zh: 'Bekasi, Indonesia' },
     logo: '',
     desc: {
       en: 'Informatics Engineering student, Faculty of Computer Science — currently in semester 5. Focused on data structures, algorithms, and modern software engineering.',
@@ -583,8 +583,8 @@ const careerRaw: CareerItem[] = [
     start: '2021-07',
     end: '2024-06',
     role: { en: 'Student — Science (IPA)', id: 'Siswa — IPA / MIPA', zh: 'Siswa — IPA / MIPA' },
-    org: 'SMA',
-    location: { en: 'Indonesia', id: 'Indonesia', zh: 'Indonesia' },
+    org: 'SMAN 14 Kota Bekasi',
+    location: { en: 'Bekasi, Indonesia', id: 'Bekasi, Indonesia', zh: 'Bekasi, Indonesia' },
     logo: '',
     desc: {
       en: 'Science major. Built a foundation in logic and analytical problem-solving that underlies learning to program.',
