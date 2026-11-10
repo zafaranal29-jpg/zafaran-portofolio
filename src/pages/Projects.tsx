@@ -14,10 +14,10 @@ export default function Projects() {
         crumb={t('Projects', 'Proyek', '项目')}
         title={t('Selected work.', 'Karya pilihan.', '精选项目成果。')}
         lead={t(
-          `Web apps, AI integrations, business systems, e-commerce, and interactive 3D — ${S.projects.length} builds with screenshots and the reasoning behind them.`,
-          `Aplikasi web, integrasi AI, sistem bisnis, e-commerce, dan 3D interaktif — ${S.projects.length} karya lengkap dengan cuplikan dan alasan di baliknya.`,
-          `Web 应用、AI 深度集成、企业系统、电商与交互式 3D — 累计 ${S.projects.length} 个完整项目，附带真实截图与技术架构解析。`,
-        )}
+                  `Projects I've worked on — ${S.projects.length} so far, each with screenshots and the reasoning behind it.`,
+                  `Kumpulan proyek yang sudah saya kerjakan — ${S.projects.length} karya sejauh ini, lengkap dengan cuplikan dan alasan di baliknya.`,
+                  `Kumpulan proyek yang sudah saya kerjakan — ${S.projects.length} karya sejauh ini, lengkap dengan cuplikan dan alasan di baliknya.`,
+                )}
       >
         {/* Most visitors land here from search. Without this the page is a
             dead end: they read the work and leave. */}
