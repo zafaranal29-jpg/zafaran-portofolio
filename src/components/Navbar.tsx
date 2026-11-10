@@ -18,6 +18,21 @@ const MENU: Array<{ to: string; label: { en: string; id: string; zh?: string }; 
   { to: '/contact', label: { en: 'Contact', id: 'Kontak', zh: '联系' } },
 ];
 
+/** Two-state language switch (EN / ID). */
+export function LanguageSwitch() {
+  const { lang, setLang } = useLanguage();
+  return (
+    <div className="lang-sw" role="group" aria-label="Language / Bahasa">
+      <button type="button" className={lang === 'en' ? 'on' : ''} aria-pressed={lang === 'en'} onClick={() => setLang('en')}>
+        EN
+      </button>
+      <button type="button" className={lang === 'id' ? 'on' : ''} aria-pressed={lang === 'id'} onClick={() => setLang('id')}>
+        ID
+      </button>
+    </div>
+  );
+}
+
 export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -207,6 +222,7 @@ export function Navbar() {
               <Icon name={m.icon as IconName} size={18} />
             </NavLink>
           ))}
+          <LanguageSwitch />
           <ThemeSwitch />
           <Link className="nav-cta" to="/contact">
             {lang === 'zh' ? '联系合作' : lang === 'id' ? 'Hubungi saya' : "Let's talk"}
@@ -247,6 +263,7 @@ export function Navbar() {
         ))}
         {/* The drawer covers the navbar, so it carries its own controls. */}
         <div className="mmenu-foot" style={{ ['--i' as string]: MENU.length }}>
+          <LanguageSwitch />
           <ThemeSwitch compact />
           <Link className="nav-cta" to="/contact" tabIndex={open ? 0 : -1} onClick={() => setMenuOpen(false)}>
             {lang === 'zh' ? '联系合作' : lang === 'id' ? 'Hubungi saya' : "Let's talk"}

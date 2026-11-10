@@ -157,17 +157,19 @@ function Cloud() {
 
 /* ---------- Key facts (AEO / GEO) ---------- */
 export function KeyFacts() {
+  const { lang } = useLanguage();
+  const t = (en: string, id: string) => (lang === 'id' ? id : en);
   const facts = [
-    { k: 'Siapa', v: `${S.name} — ${S.role}, mahasiswa Teknik Informatika.` },
-    { k: 'Berbasis di', v: 'Bekasi, Indonesia · GMT+7 (WIB)' },
-    { k: 'Pendidikan', v: 'Universitas Esa Unggul — Teknik Informatika (semester 5)' },
-    { k: 'Membangun', v: 'Aplikasi web, landing page, desain UI/UX, frontend & backend' },
-    { k: 'Teknologi', v: 'PHP · Laravel · MySQL · PostgreSQL · JavaScript · Tailwind CSS' },
-    { k: 'Kontak', v: `${S.email} · WhatsApp` },
+    { k: t('Who', 'Siapa'), v: `${S.name} — ${S.role}, ${t('Informatics Engineering student.', 'mahasiswa Teknik Informatika.')}` },
+    { k: t('Based in', 'Berbasis di'), v: 'Bekasi, Indonesia · GMT+7 (WIB)' },
+    { k: t('Education', 'Pendidikan'), v: t('Universitas Esa Unggul — Informatics Engineering (semester 5)', 'Universitas Esa Unggul — Teknik Informatika (semester 5)') },
+    { k: t('Builds', 'Membangun'), v: t('Web apps, landing pages, UI/UX design, frontend & backend', 'Aplikasi web, landing page, desain UI/UX, frontend & backend') },
+    { k: t('Stack', 'Teknologi'), v: 'PHP · Laravel · MySQL · PostgreSQL · JavaScript · Tailwind CSS' },
+    { k: t('Contact', 'Kontak'), v: `${S.email} · WhatsApp` },
   ];
   return (
-    <div className="kfacts rv" aria-label="Fakta singkat">
-      <h3>Fakta singkat</h3>
+    <div className="kfacts rv" aria-label={t('Key facts', 'Fakta singkat')}>
+      <h3>{t('Key facts', 'Fakta singkat')}</h3>
       <dl>
         {facts.map((f) => (
           <div key={f.k}>
@@ -212,15 +214,19 @@ export function HomeSections() {
       <Section
         id="about"
         kick={t('About', 'Tentang', '关于')}
-        title={t('An engineer who also runs the business.', 'Mahasiswa yang juga membangun web.', '既编码又经营的工程师。')}
+        title={t('A student who also builds for the web.', 'Mahasiswa yang juga membangun web.', '既编码又经营的工程师。')}
       >
         <div className="ab">
           <div>
             <p className="big rv">
-              Nama panggilan saya <b>{S.name}</b>. Saya mahasiswa <b>Teknik Informatika di Universitas Esa Unggul</b> (semester 5) sekaligus web developer yang fokus pada UI/UX design, frontend, dan backend development. Saya merancang antarmuka yang nyaman dipakai, membangunnya dengan kode yang bersih, dan menghubungkannya ke sistem yang andal.
+              {t('I go by ', 'Nama panggilan saya ', '')}
+              <b>{S.name}</b>
+              {t(". I'm an ", '. Saya mahasiswa ', '')}
+              <b>{t('Informatics Engineering student at Universitas Esa Unggul', 'Teknik Informatika di Universitas Esa Unggul', '')}</b>
+              {t(' (semester 5) and a web developer focused on UI/UX design, frontend, and backend development. I design comfortable interfaces, build them with clean code, and connect them to reliable systems.', ' (semester 5) sekaligus web developer yang fokus pada UI/UX design, frontend, dan backend development. Saya merancang antarmuka yang nyaman dipakai, membangunnya dengan kode yang bersih, dan menghubungkannya ke sistem yang andal.', '')}
             </p>
             <p className="about-aka rv">
-              Di luar perkuliahan, saya aktif di organisasi kemahasiswaan dan lomba. Motivasi saya sederhana: membuat teknologi yang benar-benar membantu orang lain.
+              {t('Outside class, I stay active in student organizations and competitions. My motivation is simple: building technology that genuinely helps people.', 'Di luar perkuliahan, saya aktif di organisasi kemahasiswaan dan lomba. Motivasi saya sederhana: membuat teknologi yang benar-benar membantu orang lain.', '')}
             </p>
             <Link className="btn2 rv" to="/career" style={{ display: 'inline-block', marginTop: '1.4rem' }}>
               {t('See the career timeline', 'Lihat perjalanan karier', '查看职业时间线')} →
@@ -249,11 +255,11 @@ export function HomeSections() {
           <div className="roles">
             <div className="role rv">
               <h4>{t('Web Developer & UI/UX Designer', 'Web Developer & UI/UX Designer', 'Web 开发者 & UI/UX 设计师')}</h4>
-              <p>Aplikasi web, landing page, desain antarmuka, dan sistem berbasis web — dikerjakan dari ide sampai deploy.</p>
+              <p>{t('Web apps, landing pages, interface design, and web-based systems — built from idea to deploy.', 'Aplikasi web, landing page, desain antarmuka, dan sistem berbasis web — dikerjakan dari ide sampai deploy.', '')}</p>
             </div>
             <div className="role rv">
-              <h4>{t('Mahasiswa Teknik Informatika', 'Mahasiswa Teknik Informatika', '计算机科学学生')}</h4>
-              <p>Universitas Esa Unggul — aktif mengasah kemampuan lewat tugas kuliah, organisasi, dan lomba.</p>
+              <h4>{t('Informatics Engineering Student', 'Mahasiswa Teknik Informatika', '计算机科学学生')}</h4>
+              <p>{t('Universitas Esa Unggul — constantly sharpening skills through coursework, organizations, and competitions.', 'Universitas Esa Unggul — aktif mengasah kemampuan lewat tugas kuliah, organisasi, dan lomba.', '')}</p>
             </div>
           </div>
         </div>

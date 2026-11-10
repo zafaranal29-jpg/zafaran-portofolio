@@ -201,7 +201,7 @@ const readLang = (): Language => {
     if (/^zh\b/i.test(navigator.language)) return 'zh';
     if (/^id\b/i.test(navigator.language)) return 'id';
   }
-  return 'id';
+  return 'en';
 };
 
 export function LanguageProvider({ children }: { children: ReactNode }) {

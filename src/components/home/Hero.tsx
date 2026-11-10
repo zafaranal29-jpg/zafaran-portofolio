@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { DotPortrait } from '../DotPortrait';
 import { isReducedMotion } from '../../lib/utils';
 import { S, waLink } from '../../data/site';
 import { useLanguage } from '../../lib/catalog';
@@ -284,7 +285,7 @@ export function Hero({ started }: { started: boolean }) {
         </h1>
         <p className="lead" data-split="words">
           {t(
-            'I design and build fast, accessible products with real business value.',
+            'I design interfaces that feel comfortable to use, build them with clean code, and connect them to reliable systems.',
             'Saya merancang antarmuka yang nyaman dipakai, membangunnya dengan kode yang bersih, dan menghubungkannya ke sistem yang andal.',
             '我设计并打造快速、无障碍且具有真实商业价值的产品。',
           )}
@@ -310,15 +311,7 @@ export function Hero({ started }: { started: boolean }) {
         </div>
       </div>
 
-      <img
-        className="hero-portrait"
-        src={S.portrait}
-        alt={`Foto ${S.name}`}
-        width={400}
-        height={520}
-        loading="eager"
-        decoding="async"
-      />
+      <DotPortrait started={started} />
 
       <div className="side right">
         <h2 className="title outline" data-split="lines">
@@ -327,7 +320,7 @@ export function Hero({ started }: { started: boolean }) {
         </h2>
         <p className="lead" data-split="words">
           {t(
-            'Full stack web, AI automation, and business systems — from a first sketch to production.',
+            'UI/UX design, frontend, and backend — from the first sketch to production.',
             'UI/UX design, frontend, dan backend — dari sketsa pertama sampai produksi.',
             '全栈 Web、AI 自动化和业务系统 — 从最初的草图到生产部署。',
           )}

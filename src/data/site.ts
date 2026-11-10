@@ -542,57 +542,57 @@ const featuredCerts: Cert[] = (() => {
  */
 const careerRaw: CareerItem[] = [
   {
-    period: { en: '1 periode', id: '1 periode', zh: '1 periode' },
+    period: { en: '1 term', id: '1 periode', zh: '1 periode' },
     start: '2024-10',
     end: null,
-    role: { en: 'Sekretaris Departemen PSDM', id: 'Sekretaris Departemen PSDM', zh: 'Sekretaris Departemen PSDM' },
+    role: { en: 'Secretary, HR Development Department', id: 'Sekretaris Departemen PSDM', zh: 'Sekretaris Departemen PSDM' },
     org: 'Badan Eksekutif Mahasiswa',
     location: { en: 'Bekasi, Indonesia', id: 'Bekasi, Indonesia', zh: 'Bekasi, Indonesia' },
     logo: '',
     desc: {
-      en: 'Selain aktif di bidang akademik, saya juga terlibat dalam organisasi kemahasiswaan. Menjabat sebagai Sekretaris Departemen PSDM di BEM, mengelola administrasi, dokumentasi, dan koordinasi program pengembangan anggota dengan teliti dan tepat waktu.',
+      en: 'Beyond academics, I am also active in student organizations. As Secretary of the HR Development Department in the Student Executive Board (BEM), I handled administration, documentation, and member development program coordination with care and on time.',
       id: 'Selain aktif di bidang akademik, saya juga terlibat dalam organisasi kemahasiswaan. Menjabat sebagai Sekretaris Departemen PSDM di BEM, mengelola administrasi, dokumentasi, dan koordinasi program pengembangan anggota dengan teliti dan tepat waktu.',
       zh: 'Selain aktif di bidang akademik, saya juga terlibat dalam organisasi kemahasiswaan. Menjabat sebagai Sekretaris Departemen PSDM di BEM, mengelola administrasi, dokumentasi, dan koordinasi program pengembangan anggota dengan teliti dan tepat waktu.',
     },
     points: [
-      { en: 'Mengelola administrasi, dokumentasi, dan koordinasi program pengembangan anggota.', id: 'Mengelola administrasi, dokumentasi, dan koordinasi program pengembangan anggota.', zh: 'Mengelola administrasi, dokumentasi, dan koordinasi program pengembangan anggota.' },
-      { en: 'Dipercaya sebagai Ketua Pelaksana seminar sekaligus lomba seni, memimpin tim kepanitiaan 45 orang.', id: 'Dipercaya sebagai Ketua Pelaksana seminar sekaligus lomba seni, memimpin tim kepanitiaan 45 orang.', zh: 'Dipercaya sebagai Ketua Pelaksana seminar sekaligus lomba seni, memimpin tim kepanitiaan 45 orang.' },
-      { en: 'Menyusun konsep dan anggaran, serta memastikan seluruh rangkaian acara berjalan lancar hingga evaluasi.', id: 'Menyusun konsep dan anggaran, serta memastikan seluruh rangkaian acara berjalan lancar hingga evaluasi.', zh: 'Menyusun konsep dan anggaran, serta memastikan seluruh rangkaian acara berjalan lancar hingga evaluasi.' },
+      { en: 'Managed administration, documentation, and coordination of member development programs.', id: 'Mengelola administrasi, dokumentasi, dan koordinasi program pengembangan anggota.', zh: 'Mengelola administrasi, dokumentasi, dan koordinasi program pengembangan anggota.' },
+      { en: 'Trusted as Chair of a seminar and an art competition, leading a 45-person committee.', id: 'Dipercaya sebagai Ketua Pelaksana seminar sekaligus lomba seni, memimpin tim kepanitiaan 45 orang.', zh: 'Dipercaya sebagai Ketua Pelaksana seminar sekaligus lomba seni, memimpin tim kepanitiaan 45 orang.' },
+      { en: 'Drafted the concept and budget, and ensured the whole event ran smoothly through evaluation.', id: 'Menyusun konsep dan anggaran, serta memastikan seluruh rangkaian acara berjalan lancar hingga evaluasi.', zh: 'Menyusun konsep dan anggaran, serta memastikan seluruh rangkaian acara berjalan lancar hingga evaluasi.' },
     ],
   },
   {
-    period: { en: '2024 — Sekarang', id: '2024 — Sekarang', zh: '2024 — Sekarang' },
+    period: { en: '2024 — Present', id: '2024 — Sekarang', zh: '2024 — Sekarang' },
     start: '2024-08',
     end: null,
-    role: { en: 'Mahasiswa Teknik Informatika', id: 'Mahasiswa Teknik Informatika', zh: 'Mahasiswa Teknik Informatika' },
+    role: { en: 'Informatics Engineering Student', id: 'Mahasiswa Teknik Informatika', zh: 'Mahasiswa Teknik Informatika' },
     org: 'Universitas Esa Unggul',
     location: { en: 'Jakarta, Indonesia', id: 'Jakarta, Indonesia', zh: 'Jakarta, Indonesia' },
     logo: '',
     desc: {
-      en: 'Mahasiswa Teknik Informatika, Fakultas Ilmu Komputer — saat ini semester 5. Fokus mendalami struktur data, algoritma, dan rekayasa perangkat lunak modern.',
+      en: 'Informatics Engineering student, Faculty of Computer Science — currently in semester 5. Focused on data structures, algorithms, and modern software engineering.',
       id: 'Mahasiswa Teknik Informatika, Fakultas Ilmu Komputer — saat ini semester 5. Fokus mendalami struktur data, algoritma, dan rekayasa perangkat lunak modern.',
       zh: 'Mahasiswa Teknik Informatika, Fakultas Ilmu Komputer — saat ini semester 5. Fokus mendalami struktur data, algoritma, dan rekayasa perangkat lunak modern.',
     },
     points: [
-      { en: 'Fokus mendalami struktur data, algoritma, dan rekayasa perangkat lunak modern.', id: 'Fokus mendalami struktur data, algoritma, dan rekayasa perangkat lunak modern.', zh: 'Fokus mendalami struktur data, algoritma, dan rekayasa perangkat lunak modern.' },
-      { en: 'Aktif mengasah kemampuan lewat tugas kuliah, organisasi, dan lomba.', id: 'Aktif mengasah kemampuan lewat tugas kuliah, organisasi, dan lomba.', zh: 'Aktif mengasah kemampuan lewat tugas kuliah, organisasi, dan lomba.' },
+      { en: 'Focused on data structures, algorithms, and modern software engineering.', id: 'Fokus mendalami struktur data, algoritma, dan rekayasa perangkat lunak modern.', zh: 'Fokus mendalami struktur data, algoritma, dan rekayasa perangkat lunak modern.' },
+      { en: 'Constantly sharpening skills through coursework, organizations, and competitions.', id: 'Aktif mengasah kemampuan lewat tugas kuliah, organisasi, dan lomba.', zh: 'Aktif mengasah kemampuan lewat tugas kuliah, organisasi, dan lomba.' },
     ],
   },
   {
     period: { en: '2021 — 2024', id: '2021 — 2024', zh: '2021 — 2024' },
     start: '2021-07',
     end: '2024-06',
-    role: { en: 'Siswa — IPA / MIPA', id: 'Siswa — IPA / MIPA', zh: 'Siswa — IPA / MIPA' },
+    role: { en: 'Student — Science (IPA)', id: 'Siswa — IPA / MIPA', zh: 'Siswa — IPA / MIPA' },
     org: 'SMA',
     location: { en: 'Indonesia', id: 'Indonesia', zh: 'Indonesia' },
     logo: '',
     desc: {
-      en: 'Jurusan IPA. Membangun fondasi logika dan pemecahan masalah analitis yang menjadi dasar dalam belajar pemrograman.',
+      en: 'Science major. Built a foundation in logic and analytical problem-solving that underlies learning to program.',
       id: 'Jurusan IPA. Membangun fondasi logika dan pemecahan masalah analitis yang menjadi dasar dalam belajar pemrograman.',
       zh: 'Jurusan IPA. Membangun fondasi logika dan pemecahan masalah analitis yang menjadi dasar dalam belajar pemrograman.',
     },
     points: [
-      { en: 'Membangun fondasi logika dan pemecahan masalah analitis.', id: 'Membangun fondasi logika dan pemecahan masalah analitis.', zh: 'Membangun fondasi logika dan pemecahan masalah analitis.' },
+      { en: 'Built a foundation in logic and analytical problem-solving.', id: 'Membangun fondasi logika dan pemecahan masalah analitis.', zh: 'Membangun fondasi logika dan pemecahan masalah analitis.' },
     ],
   },
 ];
@@ -753,41 +753,41 @@ export const S: SiteConfig = {
    */
   faq: [
     {
-      q: { en: 'Siapa Zafaran?', id: 'Siapa Zafaran?', zh: 'Siapa Zafaran?' },
+      q: { en: 'Who is Zafaran?', id: 'Siapa Zafaran?', zh: 'Siapa Zafaran?' },
       a: {
-        en: 'Zafaran adalah mahasiswa Teknik Informatika di Universitas Esa Unggul sekaligus web developer yang fokus pada UI/UX design, frontend, dan backend development.',
+        en: 'Zafaran is an Informatics Engineering student at Universitas Esa Unggul and a web developer focused on UI/UX design, frontend, and backend development.',
         id: 'Zafaran adalah mahasiswa Teknik Informatika di Universitas Esa Unggul sekaligus web developer yang fokus pada UI/UX design, frontend, dan backend development.',
         zh: 'Zafaran adalah mahasiswa Teknik Informatika di Universitas Esa Unggul sekaligus web developer yang fokus pada UI/UX design, frontend, dan backend development.',
       },
     },
     {
-      q: { en: 'Apa saja yang bisa dikerjakan?', id: 'Apa saja yang bisa dikerjakan?', zh: 'Apa saja yang bisa dikerjakan?' },
+      q: { en: 'What can you build?', id: 'Apa saja yang bisa dikerjakan?', zh: 'Apa saja yang bisa dikerjakan?' },
       a: {
-        en: 'Aplikasi web, landing page, desain antarmuka (UI/UX), pengembangan frontend & backend, serta sistem berbasis web seperti kasir atau manajemen data.',
+        en: 'Web apps, landing pages, UI/UX design, frontend & backend development, and web-based systems like a POS or a data management tool.',
         id: 'Aplikasi web, landing page, desain antarmuka (UI/UX), pengembangan frontend & backend, serta sistem berbasis web seperti kasir atau manajemen data.',
         zh: 'Aplikasi web, landing page, desain antarmuka (UI/UX), pengembangan frontend & backend, serta sistem berbasis web seperti kasir atau manajemen data.',
       },
     },
     {
-      q: { en: 'Teknologi apa yang digunakan?', id: 'Teknologi apa yang digunakan?', zh: 'Teknologi apa yang digunakan?' },
+      q: { en: 'What technology do you use?', id: 'Teknologi apa yang digunakan?', zh: 'Teknologi apa yang digunakan?' },
       a: {
-        en: 'Terutama PHP dengan Laravel, MySQL / PostgreSQL, HTML, CSS (Tailwind), dan JavaScript — dipilih sesuai kebutuhan tiap proyek.',
+        en: 'Mainly PHP with Laravel, MySQL / PostgreSQL, HTML, CSS (Tailwind), and JavaScript — chosen per project, not forced.',
         id: 'Terutama PHP dengan Laravel, MySQL / PostgreSQL, HTML, CSS (Tailwind), dan JavaScript — dipilih sesuai kebutuhan tiap proyek.',
         zh: 'Terutama PHP dengan Laravel, MySQL / PostgreSQL, HTML, CSS (Tailwind), dan JavaScript — dipilih sesuai kebutuhan tiap proyek.',
       },
     },
     {
-      q: { en: 'Bagaimana cara memulai kerja sama?', id: 'Bagaimana cara memulai kerja sama?', zh: 'Bagaimana cara memulai kerja sama?' },
+      q: { en: 'How do we start a project?', id: 'Bagaimana cara memulai kerja sama?', zh: 'Bagaimana cara memulai kerja sama?' },
       a: {
-        en: 'Kirim pesan lewat WhatsApp atau email berisi ringkasan kebutuhan, lalu kita diskusikan ruang lingkup dan detailnya.',
+        en: 'Send a brief via WhatsApp or email, then we discuss the scope and details together.',
         id: 'Kirim pesan lewat WhatsApp atau email berisi ringkasan kebutuhan, lalu kita diskusikan ruang lingkup dan detailnya.',
         zh: 'Kirim pesan lewat WhatsApp atau email berisi ringkasan kebutuhan, lalu kita diskusikan ruang lingkup dan detailnya.',
       },
     },
     {
-      q: { en: 'Berapa lama pengerjaannya?', id: 'Berapa lama pengerjaannya?', zh: 'Berapa lama pengerjaannya?' },
+      q: { en: 'How long does it take?', id: 'Berapa lama pengerjaannya?', zh: 'Berapa lama pengerjaannya?' },
       a: {
-        en: 'Tergantung ruang lingkup proyek. Detail timeline disepakati di awal sebelum pengerjaan dimulai.',
+        en: 'It depends on the scope. The timeline is agreed up front before work starts.',
         id: 'Tergantung ruang lingkup proyek. Detail timeline disepakati di awal sebelum pengerjaan dimulai.',
         zh: 'Tergantung ruang lingkup proyek. Detail timeline disepakati di awal sebelum pengerjaan dimulai.',
       },
@@ -801,7 +801,7 @@ export const S: SiteConfig = {
   testimonials: [],
 
   headlineRotator: {
-    en: ['UI/UX design', 'frontend', 'backend', 'aplikasi web'],
+    en: ['UI/UX design', 'frontend', 'backend', 'web apps'],
     id: ['desain UI/UX', 'frontend', 'backend', 'aplikasi web'],
     zh: ['UI/UX design', 'frontend', 'backend', 'aplikasi web'],
   },
@@ -831,9 +831,9 @@ export const S: SiteConfig = {
    * the list stays reserved for destinations that appear nowhere else.
    */
   links: [
-    { label: { en: 'Portofolio', id: 'Portofolio', zh: 'Portofolio' }, note: { en: 'Halaman utama & latar belakang', id: 'Halaman utama & latar belakang', zh: 'Halaman utama & latar belakang' }, url: '/', icon: 'web', featured: true },
-    { label: { en: 'Proyek', id: 'Proyek', zh: 'Proyek' }, note: { en: 'Aplikasi web yang sudah dibuat', id: 'Aplikasi web yang sudah dibuat', zh: 'Aplikasi web yang sudah dibuat' }, url: '/projects', icon: 'folder' },
-    { label: { en: 'Hubungi saya', id: 'Hubungi saya', zh: 'Hubungi saya' }, note: { en: 'Pertanyaan atau sekadar menyapa', id: 'Pertanyaan atau sekadar menyapa', zh: 'Pertanyaan atau sekadar menyapa' }, url: '/contact', icon: 'mail' },
+    { label: { en: 'Portfolio', id: 'Portofolio', zh: 'Portofolio' }, note: { en: 'Main page & background', id: 'Halaman utama & latar belakang', zh: 'Halaman utama & latar belakang' }, url: '/', icon: 'web', featured: true },
+    { label: { en: 'Projects', id: 'Proyek', zh: 'Proyek' }, note: { en: 'Web apps I have built', id: 'Aplikasi web yang sudah dibuat', zh: 'Aplikasi web yang sudah dibuat' }, url: '/projects', icon: 'folder' },
+    { label: { en: 'Contact me', id: 'Hubungi saya', zh: 'Hubungi saya' }, note: { en: 'Questions or just say hi', id: 'Pertanyaan atau sekadar menyapa', zh: 'Pertanyaan atau sekadar menyapa' }, url: '/contact', icon: 'mail' },
   ],
 
   /*
@@ -854,11 +854,11 @@ export const S: SiteConfig = {
   hubs: [],
 
   contactTypes: [
-    { en: 'Pengembangan Web', id: 'Pengembangan Web', zh: 'Pengembangan Web' },
+    { en: 'Web Development', id: 'Pengembangan Web', zh: 'Pengembangan Web' },
     { en: 'UI/UX Design', id: 'UI/UX Design', zh: 'UI/UX Design' },
     { en: 'Frontend', id: 'Frontend', zh: 'Frontend' },
     { en: 'Backend', id: 'Backend', zh: 'Backend' },
-    { en: 'Lainnya', id: 'Lainnya', zh: 'Lainnya' },
+    { en: 'Other', id: 'Lainnya', zh: 'Lainnya' },
   ],
   /*
    * Budget bands mirror the published price ladder (Landing Page 800rb · Business

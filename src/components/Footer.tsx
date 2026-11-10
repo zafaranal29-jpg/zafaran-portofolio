@@ -17,21 +17,21 @@ export function Footer() {
         <Link className="brand" to="/">
           <Brand size={28} mark />
         </Link>
-        <p>{S.role} — web developer dan mahasiswa Teknik Informatika dari Indonesia.</p>
+        <p>{t(`${S.role} — web developer and Informatics Engineering student from Indonesia.`, `${S.role} — web developer dan mahasiswa Teknik Informatika dari Indonesia.`, '')}</p>
         <div className="ft-dl">
           <span>CV</span>
           <span>{t('Coming soon', 'Segera hadir', '即将推出')}</span>
         </div>
       </div>
       <nav aria-label="Menu footer">
-        <h2>Menu</h2>
-        <Link to="/">Beranda</Link>
-        <Link to="/projects">Proyek</Link>
-        <Link to="/career">Karier</Link>
-        <Link to="/contact">Kontak</Link>
+        <h2>{t('Menu', 'Menu')}</h2>
+        <Link to="/">{t('Home', 'Beranda')}</Link>
+        <Link to="/projects">{t('Projects', 'Proyek')}</Link>
+        <Link to="/career">{t('Career', 'Karier')}</Link>
+        <Link to="/contact">{t('Contact', 'Kontak')}</Link>
       </nav>
       <nav aria-label="Media sosial">
-        <h2>Sosial</h2>
+        <h2>{t('Social', 'Sosial')}</h2>
         <a href={waLink(lang)} target="_blank" rel="noopener">
           WhatsApp
         </a>
@@ -42,7 +42,7 @@ export function Footer() {
       </nav>
       <div className="copy">
         <span>
-          © {year} {S.name}. Hak cipta dilindungi.
+          {t(`© ${year} ${S.name}. All rights reserved.`, `© ${year} ${S.name}. Hak cipta dilindungi.`, '')}
         </span>
         <span className="clk">
           <i />
@@ -55,7 +55,7 @@ export function Footer() {
             scrollTo({ top: 0, behavior: 'smooth' });
           }}
         >
-          Kembali ke atas ↑
+          {t('Back to top ↑', 'Kembali ke atas ↑', '')}
         </a>
       </div>
     </footer>
