@@ -21,7 +21,7 @@ export const CONTACT_PHONE = '+62881025379822';
 export const WHATSAPP_NUMBER = '62881025379822';
 export const TWITTER_HANDLE = '';
 export const GA_MEASUREMENT_ID = '';
-export const SITE_ORIGIN = 'https://zafaran.vercel.app';
+export const SITE_ORIGIN = 'https://zafaranhz.vercel.app';
 export const SOCIAL_LINKS = {
   instagram: 'https://www.instagram.com/zafaranhz/',
   tiktok: '',
