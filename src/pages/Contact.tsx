@@ -214,11 +214,17 @@ export default function Contact() {
         {/* Some enquiries arrive as "can I see your CV first?" — the PDF is
             already published, so the answer is one click instead of a reply. */}
         <p className="cv-dl rv">
-          <span className="btn2" style={{ opacity: 0.55, cursor: 'not-allowed' }}>
+          <a
+            className="btn2"
+            href={S.resume.creativeId}
+            target="_blank"
+            rel="noopener"
+            download="CV_M_Hafidz_Al_Zafaran.pdf"
+          >
             <Icon name="arrow" size={14} />
-            {t('CV — coming soon', 'CV — segera hadir', '简历 — 即将推出')}
-          </span>
-          <span>{t('Sedang disiapkan.', 'Sedang disiapkan.', '正在准备中。')}</span>
+            {t('Download CV (PDF)', 'Unduh CV (PDF)', '下载简历 (PDF)')}
+          </a>
+          <span>{t('Updated resume · PDF', 'Resume terbaru · PDF', '最新简历 · PDF')}</span>
         </p>
       </PageHeader>
 

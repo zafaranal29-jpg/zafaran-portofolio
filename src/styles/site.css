@@ -831,10 +831,9 @@ body{background:var(--next-bg);color:var(--text);font-family:system-ui,-apple-sy
 /* ---------- Potret di tengah ---------- */
 .dot-portrait{
   position:relative;z-index:1;align-self:center;
-  /* The aspect ratio must match the point grid (115 x 146.35 -> 0.786) or the
-     head gets distorted. It was 0.956/1 for the old square 115x121 grid. */
-  height:min(84svh,54vw);aspect-ratio:0.786/1;
-  margin-inline:calc(-1 * clamp(0px,7vw,130px));   /* sedikit masuk ke area teks supaya terasa menyatu */
+  /* Aspect ratio matches grid 115x146 (115 / (146 * 0.866) = 0.910) */
+  height:min(82svh,50vw);aspect-ratio:0.910/1;
+  margin-inline:auto;
   margin-bottom:0;
   touch-action:pan-y;cursor:crosshair;
   /* Dot geometry, read by DotPortrait.tsx. Shared by BOTH themes: light mode
@@ -888,7 +887,7 @@ html[data-theme="light"]{--dot-invert:1}
 /* ================= MOBILE ================= */
 @media (max-width:900px){
   .hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;gap:0;align-items:start;padding-top:2.5rem}
-  .dot-portrait{grid-row:1;justify-self:center;width:min(118vw,600px);height:auto;aspect-ratio:.786/1;margin:0 0 -8vw;max-width:none}
+  .dot-portrait{grid-row:1;justify-self:center;width:min(118vw,600px);height:auto;aspect-ratio:.910/1;margin:0 0 -8vw;max-width:none}
   .side{padding-bottom:0}
   .side.left{grid-row:2;align-items:center;text-align:center;margin-top:-2rem}
   .side.right{grid-row:3;align-items:center;text-align:center;margin-top:1.25rem;padding-bottom:7rem}

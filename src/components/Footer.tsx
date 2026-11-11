@@ -20,7 +20,9 @@ export function Footer() {
         <p>{t(`${S.role} — web developer and Informatics Engineering student from Indonesia.`, `${S.role} — web developer dan mahasiswa Teknik Informatika dari Indonesia.`, '')}</p>
         <div className="ft-dl">
           <span>CV</span>
-          <span>{t('Coming soon', 'Segera hadir', '即将推出')}</span>
+          <a href={S.resume.creativeId} target="_blank" rel="noopener" download="CV_M_Hafidz_Al_Zafaran.pdf">
+            {t('Download PDF', 'Unduh PDF', '下载 PDF')}
+          </a>
         </div>
       </div>
       <nav aria-label="Menu footer">
