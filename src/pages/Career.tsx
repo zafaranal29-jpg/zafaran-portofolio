@@ -158,9 +158,15 @@ export default function Career() {
         </div>
 
         <div style={{ display: 'flex', gap: '.8rem', flexWrap: 'wrap', marginTop: '2rem' }}>
-          <span className="btn2" style={{ opacity: 0.55, cursor: 'not-allowed' }}>
-            {t('CV — coming soon', 'CV — segera hadir', '简历 — 即将推出')}
-          </span>
+          <a
+            className="btn2"
+            href={S.resume.creativeId}
+            target="_blank"
+            rel="noopener"
+            download="CV_M_Hafidz_Al_Zafaran.pdf"
+          >
+            {t('Download CV (PDF)', 'Unduh CV (PDF)', '下载简历 (PDF)')}
+          </a>
           <Link className="btn2" to="/contact">
             {t('Work with me', 'Bekerja sama', '与我合作')} →
           </Link>
