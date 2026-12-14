@@ -42,4 +42,24 @@ export const rawProjects: RawProject[] = [
     },
     icons: ["Laravel", "PHP", "MySQL"],
   },
+  {
+    title: {
+      en: "ZeeBooth — In-Browser Photo Booth",
+      id: "ZeeBooth — Photo Booth Online di Browser",
+    },
+    category: "Web App",
+    best: true,
+    description: {
+      en: "A browser-based photo booth that needs no install — pick 1 to 4 poses, apply a live face filter, let the camera fire automatically, then choose a frame, add a caption, and finish with a photo effect. Built with Laravel and plain JavaScript: 71 procedural frames, 65 photo effects, 7 face filters, and 7 flash palettes, with the strip composited client-side on Canvas over WebRTC. Includes a gallery, share links, a demo mode, per-user storage quotas, and an installable PWA.",
+      id: "Photo booth berbasis browser yang tidak perlu instalasi — pilih 1 sampai 4 pose, pakai filter wajah real-time, kamera menjepret otomatis, lalu tentukan frame, caption, dan efek foto. Dibangun dengan Laravel dan JavaScript tanpa framework: 71 frame prosedural, 65 efek foto, 7 filter wajah, dan 7 palet flash, dengan strip digambar di sisi klien memakai Canvas dan WebRTC. Dilengkapi galeri, tautan berbagi, mode demo, kuota penyimpanan per pengguna, serta PWA yang bisa dipasang di ponsel.",
+    },
+    urlDirect: "https://zeebooth.site.je/",
+    srcImage: "img/projects/zeebooth.webp",
+    images: ["/img/projects/zeebooth.webp"],
+    tags: {
+      en: ["Laravel", "PHP", "MySQL", "Photo Booth", "PWA"],
+      id: ["Laravel", "PHP", "MySQL", "Photo Booth", "PWA"],
+    },
+    icons: ["Laravel", "PHP", "MySQL"],
+  },
 ];
