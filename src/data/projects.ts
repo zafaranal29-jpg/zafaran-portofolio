@@ -33,7 +33,7 @@ export const rawProjects: RawProject[] = [
       en: "A web-based cashier and digital ordering app built to modernize how a traditional coffee shop operates. Customers order directly from their table without queuing, while the owner monitors every order via an admin panel. The UI uses a modern dark theme with bright accents, responsive and optimized for customers' phones.",
       id: "Aplikasi kasir dan pemesanan digital berbasis web untuk memodernisasi operasional warung kopi tradisional. Pelanggan dapat memesan langsung dari meja tanpa perlu mengantre, sementara pemilik memantau seluruh pesanan lewat panel admin. Antarmuka dirancang dengan tema gelap (dark mode) yang modern dengan aksen warna cerah, responsif dan dioptimalkan untuk perangkat mobile pelanggan.",
     },
-    urlDirect: "https://github.com/bintangssaputra20-hue/PROJECT_WARKOP_SDB",
+    urlDirect: "https://warkopsdb.site.je/",
     srcImage: "img/projects/warkop-sdb.webp",
     images: ["/img/projects/warkop-sdb.webp"],
     tags: {
